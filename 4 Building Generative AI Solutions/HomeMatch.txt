@@ -1,0 +1,9 @@
+Installation
+
+pip install -r requirements.txt\
+
+Usage
+
+1 Install the dependencies as mentioned above
+2 Set up your OpenAI API key. Replace 'YOUR_OPENAI_API_KEY' with your actual API key in the code.
+3 Run the notebook in jupyter
